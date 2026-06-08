@@ -1,4 +1,4 @@
-package com.generation.lojadegames;
+package com.generation.projeto_final_bloco_02;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
